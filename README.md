@@ -10,7 +10,7 @@ This project was developed as a college project to demonstrate full-stack web de
 
 **Live Website:** [https://fitness-tracker-o7me.onrender.com](https://fitness-tracker-o7me.onrender.com)
 
-**GitHub Repository:** https://github.com/Prince-pandey2711/fitness-tracker
+**GitHub Repository:**https://github.com/harshitkrishna696-tech/fitnes-tracker.git
 
 The application is deployed on Render using Docker.
 
