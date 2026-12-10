@@ -167,7 +167,7 @@ Deployment workflow:
 
 **Deployment Platform:** Render
 
-**Source Code:** https://github.com/Prince-pandey2711/fitness-tracker
+**Source Code:** https://github.com/harshitkrishna696-tech/fitness-tracker
 
 **Live Demo:** https://fitness-tracker-07me.onrender.com
 
